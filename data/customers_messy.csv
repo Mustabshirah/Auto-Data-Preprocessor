@@ -1,0 +1,6 @@
+CustomerID,Age,Gender,AnnualIncome
+1,25.0,Male,50000.0
+2,,Female,60000.0
+3,35.0,,
+4,,Female,80000.0
+5,45.0,Male,90000.0

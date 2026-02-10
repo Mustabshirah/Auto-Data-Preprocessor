@@ -1,0 +1,6 @@
+StudentID,MathScore,Attendance,Grade
+201,85.0,90.0,A
+202,90.0,,A
+203,,85.0,B
+204,70.0,80.0,
+205,,95.0,A

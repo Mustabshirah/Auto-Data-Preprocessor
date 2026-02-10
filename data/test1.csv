@@ -1,0 +1,11 @@
+StudentID,Name,MathScore,Attendance,Grade,Passed
+1,Alice,85,90.0,A,Yes
+2,Bob,78,,B,Yes
+3,Charlie,92,95.5,A,Yes
+4,David,,80.0,C,No
+5,Eva,88,88.0,B,Yes
+6,Frank,75,,C,No
+7,Grace,95,100.0,A,
+8,Henry,,85.5,B,Yes
+9,Ivy,82,87.0,B,Yes
+10,Jack,90,,A,Yes

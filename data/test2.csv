@@ -1,0 +1,11 @@
+StudentID,Name,MathScore,Attendance,Grade
+1,Ali,85,95,A
+2,Aisha,90,88,B
+3,Ahmed,,92,A
+4,Sara,78,,B
+5,Zara,88.0,85,
+6,Omar,92,90,A
+7,Mariam,80,,C
+8,Rehan,,87,B
+9,Hina,75,80,
+10,Usman,82,88,A

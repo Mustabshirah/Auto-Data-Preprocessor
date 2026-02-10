@@ -1,0 +1,6 @@
+OrderID,Product,Quantity,Price
+101,Laptop,1.0,1200.0
+102,Phone,2.0,800.0
+103,Laptop,,1200.0
+104,,1.0,500.0
+105,Tablet,3.0,
